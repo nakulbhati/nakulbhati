@@ -11,7 +11,7 @@ At **Abu Dhabi Securities Exchange (ADX)**, I lead DevOps and cloud platform ini
 
 I work across the technology lifecycle—from architecture and platform foundations through secure delivery, resilience and operational governance—with a focus on **business alignment, security by design, scalability and measurable outcomes**.
 
-[LinkedIn](https://www.linkedin.com/in/narendra-ai-fintech-devsecops/) · [Stack Overflow Story](https://stackoverflow.com/story/nakulsinghbhati) · [Email](mailto:nakul.bhati@yahoo.in)
+[Download CV (PDF)](docs/Narendra_Singh_Bhati_CV.pdf) · [Download CV (Word)](docs/Narendra_Singh_Bhati_CV.docx) · [LinkedIn](https://www.linkedin.com/in/narendra-ai-fintech-devsecops/) · [Stack Overflow Story](https://stackoverflow.com/story/nakulsinghbhati) · [Email](mailto:nakul.bhati@yahoo.in)
 
 ---
 
@@ -109,6 +109,13 @@ Technology exposure includes **Azure AI Foundry** for building and exploring ent
 - **Pragmatic transformation:** Modernise incrementally, manage technical risk and prioritise outcomes over technology for its own sake.
 
 ---
+
+## Download CV
+
+Download the current CV in your preferred format:
+
+- [PDF version](docs/Narendra_Singh_Bhati_CV.pdf)
+- [Editable Word version](docs/Narendra_Singh_Bhati_CV.docx)
 
 ## Connect
 
