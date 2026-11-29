@@ -1,7 +1,7 @@
 # Nakul Bhati
 ### Cloud & Technology Architecture Leader
 
-**Enterprise Architecture · Cloud & Platform Strategy · Cybersecurity · Digital Transformation · AI**
+**Enterprise Architecture · Cloud & Platform Strategy · Cybersecurity · Digital Transformation · AI & Agentic Platforms**
 
 I connect deep engineering experience with architecture and technology leadership to design, modernise and secure enterprise platforms.
 
@@ -11,7 +11,7 @@ I currently lead DevOps and cloud platform initiatives in the financial-exchange
 
 My focus is broader than tools or pipelines: **architecture aligned with business goals, security by design, operational resilience and measurable transformation.**
 
-[LinkedIn](https://www.linkedin.com/in/kunwar-nakul-singh-bhati/) · [Stack Overflow Story](https://stackoverflow.com/story/nakulsinghbhati) · [Email](mailto:nakul.bhati@yahoo.in)
+[LinkedIn](https://www.linkedin.com/in/narendra-ai-fintech-devsecops/) · [Stack Overflow Story](https://stackoverflow.com/story/nakulsinghbhati) · [Email](mailto:nakul.bhati@yahoo.in)
 
 ---
 
@@ -25,7 +25,7 @@ My focus is broader than tools or pipelines: **architecture aligned with busines
 | **Cybersecurity & DevSecOps** | Cloud security, secure CI/CD, vulnerability management, policy and compliance automation |
 | **Reliability & Resilience** | High availability, disaster recovery, observability and operational excellence |
 | **Digital Transformation** | Modernisation, standardisation, automation and technology-enabled business outcomes |
-| **AI & Emerging Technology** | AI infrastructure, agentic AI initiatives, MCP and secure enterprise integration |
+| **AI & Emerging Technology** | Azure AI Foundry, agentic AI initiatives, Microsoft 365 Copilot, GitHub Copilot and MCP |
 | **Technology Leadership** | Cross-functional delivery, stakeholder alignment, technical direction and vendor collaboration |
 
 ## Selected Transformation Experience
@@ -39,8 +39,10 @@ Worked on a private-cloud platform initiative involving migration from AWS-based
 ### DevSecOps & security automation
 Integrating security and compliance practices into delivery workflows through infrastructure-as-code scanning, container security, code analysis and automated controls.
 
-### AI & agentic platform initiatives
-Contributed from the DevOps and security perspective to AI coworker and agentic-AI initiatives, focusing on the infrastructure, automation and security foundations needed for enterprise adoption.
+### AI, agentic platforms & AI-assisted engineering
+Contributed from the DevOps and security perspective to AI coworker and agentic-AI initiatives, focusing on the infrastructure, automation, integration and security foundations needed for enterprise adoption.
+
+My AI-related technology experience includes **Azure AI Foundry** for enterprise AI and agent platform capabilities, **Microsoft 365 Copilot** for AI-assisted knowledge-work scenarios, and **GitHub Copilot** for AI-assisted software engineering. I am also interested in the architecture and governance considerations around **Model Context Protocol (MCP)**, secure tool integration, identity, access control and operational oversight for AI-enabled systems.
 
 ---
 
@@ -52,6 +54,13 @@ Contributed from the DevOps and security perspective to AI coworker and agentic-
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+
+**AI, Agents & Developer Productivity**
+
+![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Microsoft 365 Copilot](https://img.shields.io/badge/Microsoft_365_Copilot-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B5FC7?style=flat-square)
 
 **Platforms & Orchestration**
 
@@ -96,6 +105,7 @@ Contributed from the DevOps and security perspective to AI coworker and agentic-
 - **Security by design:** Build security, governance and compliance into platforms and delivery processes.
 - **Resilience at scale:** Design for availability, recoverability, performance and operational continuity.
 - **Automation as a foundation:** Standardise repeatable work and enable engineering teams to deliver safely.
+- **Responsible AI adoption:** Apply AI capabilities with appropriate identity, data protection, governance and human oversight.
 - **Pragmatic innovation:** Adopt cloud-native and AI capabilities where they create measurable value.
 
 ---
@@ -104,7 +114,7 @@ Contributed from the DevOps and security perspective to AI coworker and agentic-
 
 I welcome conversations about enterprise architecture, cloud and platform strategy, cybersecurity, technology transformation and responsible enterprise AI adoption.
 
-- **LinkedIn:** [linkedin.com/in/kunwar-nakul-singh-bhati](https://www.linkedin.com/in/kunwar-nakul-singh-bhati/)
+- **LinkedIn:** [linkedin.com/in/narendra-ai-fintech-devsecops](https://www.linkedin.com/in/narendra-ai-fintech-devsecops/)
 - **GitHub:** [github.com/nakulbhati](https://github.com/nakulbhati)
 - **Email:** [nakul.bhati@yahoo.in](mailto:nakul.bhati@yahoo.in)
 
