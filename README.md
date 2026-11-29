@@ -1,48 +1,48 @@
-# Nakul Bhati
+# Narendra Singh Bhati
 ### Cloud & Technology Architecture Leader
 
-**Enterprise Architecture · Cloud & Platform Strategy · Cybersecurity · Digital Transformation · AI & Agentic Platforms**
+**Enterprise & Solution Architecture · Cloud & Platform Strategy · Cybersecurity · Financial Services Technology · AI & Digital Transformation**
 
-I connect deep engineering experience with architecture and technology leadership to design, modernise and secure enterprise platforms.
+I lead the design, modernisation and secure operation of enterprise technology platforms, connecting engineering execution with business priorities, architecture decisions and operational outcomes.
 
-With **12+ years in technology**, I have worked across cloud computing, infrastructure, virtualization, automation and cybersecurity, spanning AWS, Microsoft Azure, Red Hat OpenShift, Kubernetes and private-cloud environments.
+With **13+ years of experience across IT and technology**, I bring a broad background in cloud computing, infrastructure, virtualization, automation and cybersecurity. My experience spans financial services, banking, telecommunications and enterprise environments, with hands-on depth across AWS, Microsoft Azure, OpenStack, Red Hat OpenShift and Kubernetes.
 
-I currently lead DevOps and cloud platform initiatives in the financial-exchange environment at **Abu Dhabi Securities Exchange (ADX)**. My work brings together engineering, infrastructure, security and delivery to support reliable, scalable and well-governed technology services.
+At **Abu Dhabi Securities Exchange (ADX)**, I lead DevOps and cloud platform initiatives in a regulated financial-market environment. My remit brings together platform engineering, cloud and infrastructure strategy, DevSecOps, automation, reliability and cross-functional delivery.
 
-My focus is broader than tools or pipelines: **architecture aligned with business goals, security by design, operational resilience and measurable transformation.**
+I work across the technology lifecycle—from architecture and platform foundations through secure delivery, resilience and operational governance—with a focus on **business alignment, security by design, scalability and measurable outcomes**.
 
 [LinkedIn](https://www.linkedin.com/in/narendra-ai-fintech-devsecops/) · [Stack Overflow Story](https://stackoverflow.com/story/nakulsinghbhati) · [Email](mailto:nakul.bhati@yahoo.in)
 
 ---
 
-## Architecture & Leadership Focus
+## Executive & Architecture Capabilities
 
-| Domain | Focus |
+| Capability | Scope |
 |---|---|
-| **Enterprise & Solution Architecture** | Architecture decisions, platform modernisation, integration and technology roadmaps |
-| **Cloud & Infrastructure Strategy** | AWS, Azure, hybrid cloud, private cloud, virtualization and OpenStack |
-| **Platform Engineering** | Red Hat OpenShift, Kubernetes, container platforms and platform automation |
-| **Cybersecurity & DevSecOps** | Cloud security, secure CI/CD, vulnerability management, policy and compliance automation |
-| **Reliability & Resilience** | High availability, disaster recovery, observability and operational excellence |
-| **Digital Transformation** | Modernisation, standardisation, automation and technology-enabled business outcomes |
-| **AI & Emerging Technology** | Azure AI Foundry, agentic AI initiatives, Microsoft 365 Copilot, GitHub Copilot and MCP |
-| **Technology Leadership** | Cross-functional delivery, stakeholder alignment, technical direction and vendor collaboration |
+| **Technology & Solution Architecture** | Architecture direction, design decisions, technology roadmaps, integration and modernisation |
+| **Cloud & Infrastructure Strategy** | AWS, Azure, hybrid and private cloud, virtualization, OpenStack and infrastructure transformation |
+| **Platform & Engineering Leadership** | OpenShift, Kubernetes, platform engineering, CI/CD, automation and developer enablement |
+| **Cybersecurity & DevSecOps** | Cloud security, secure software delivery, vulnerability management, policy-as-code and compliance automation |
+| **Resilience & Service Reliability** | High availability, disaster recovery, observability, capacity and operational excellence |
+| **Financial Services Technology** | Technology delivery in regulated environments, governance, control and service continuity |
+| **AI & Emerging Technology** | Azure AI Foundry, agentic AI, Microsoft 365 Copilot, GitHub Copilot, MCP and AI platform foundations |
+| **Leadership & Delivery** | Cross-functional coordination, stakeholder engagement, vendor collaboration and translating technical trade-offs into business decisions |
 
-## Selected Transformation Experience
+## Selected Architecture & Transformation Work
 
-### Enterprise platform modernisation
-Contributing to the design and evolution of enterprise platforms across cloud, private-cloud and hybrid environments, with an emphasis on scalability, resilience, security and operational consistency.
+### Financial-market platform engineering | ADX
+Lead DevOps and cloud platform initiatives supporting the technology environment of a financial exchange. Focus areas include delivery automation, platform reliability, infrastructure integration, security controls and operational readiness in a regulated context.
 
-### Private cloud & OpenShift transformation
-Worked on a private-cloud platform initiative involving migration from AWS-based workloads to on-premises infrastructure using Red Hat OpenShift and OpenShift Virtualization. The solution was designed around a target of **30 million live users**, with a scale path toward **100 million**. The initiative also focused on high availability, disaster recovery and infrastructure efficiency.
+### Private cloud & OpenShift modernisation
+Worked on a private-cloud transformation involving the migration of AWS-based workloads to on-premises infrastructure using Red Hat OpenShift and OpenShift Virtualization. The target architecture was designed for **30 million concurrent live users**, with a scale path toward **100 million**. The work included platform resilience, high availability and disaster recovery, with an approximately **35% improvement in infrastructure efficiency** reported for the initiative.
 
 ### DevSecOps & security automation
-Integrating security and compliance practices into delivery workflows through infrastructure-as-code scanning, container security, code analysis and automated controls.
+Embed security and compliance checks into engineering workflows, including infrastructure-as-code scanning, container security, code analysis and automated controls. The objective is to make security an integrated part of platform and software delivery rather than a late-stage checkpoint.
 
-### AI, agentic platforms & AI-assisted engineering
-Contributed from the DevOps and security perspective to AI coworker and agentic-AI initiatives, focusing on the infrastructure, automation, integration and security foundations needed for enterprise adoption.
+### AI, agentic platforms & AI-enabled engineering
+Contributed from the DevOps and security perspective to AI coworker and agentic-AI initiatives, with attention to the platform, automation, integration and security foundations required for enterprise adoption.
 
-My AI-related technology experience includes **Azure AI Foundry** for enterprise AI and agent platform capabilities, **Microsoft 365 Copilot** for AI-assisted knowledge-work scenarios, and **GitHub Copilot** for AI-assisted software engineering. I am also interested in the architecture and governance considerations around **Model Context Protocol (MCP)**, secure tool integration, identity, access control and operational oversight for AI-enabled systems.
+Technology exposure includes **Azure AI Foundry** for building and exploring enterprise AI solutions, **Microsoft 365 Copilot** for AI-assisted knowledge work, and **GitHub Copilot** for AI-assisted software engineering. I am also focused on the architecture and governance implications of **Model Context Protocol (MCP)**, including secure tool integration, identity, access control, auditability and operational oversight.
 
 ---
 
@@ -99,20 +99,20 @@ My AI-related technology experience includes **Azure AI Foundry** for enterprise
 
 ---
 
-## Technology Leadership Principles
+## Leadership Principles
 
-- **Business-aligned architecture:** Start with business capabilities and outcomes, then make technology decisions.
-- **Security by design:** Build security, governance and compliance into platforms and delivery processes.
-- **Resilience at scale:** Design for availability, recoverability, performance and operational continuity.
-- **Automation as a foundation:** Standardise repeatable work and enable engineering teams to deliver safely.
-- **Responsible AI adoption:** Apply AI capabilities with appropriate identity, data protection, governance and human oversight.
-- **Pragmatic innovation:** Adopt cloud-native and AI capabilities where they create measurable value.
+- **Business-first technology decisions:** Connect architecture choices to business capabilities, risk, cost and measurable outcomes.
+- **Secure by design:** Integrate security, governance and compliance into platforms and engineering processes.
+- **Resilience as an architectural requirement:** Design for availability, recoverability, performance and continuity.
+- **Engineering enablement:** Use automation and platform engineering to improve consistency, delivery speed and developer experience.
+- **Responsible enterprise AI:** Consider identity, data protection, governance, auditability and human oversight from the outset.
+- **Pragmatic transformation:** Modernise incrementally, manage technical risk and prioritise outcomes over technology for its own sake.
 
 ---
 
 ## Connect
 
-I welcome conversations about enterprise architecture, cloud and platform strategy, cybersecurity, technology transformation and responsible enterprise AI adoption.
+Open to conversations about technology and solution architecture, cloud and platform strategy, cybersecurity, financial-services technology, digital transformation and enterprise AI.
 
 - **LinkedIn:** [linkedin.com/in/narendra-ai-fintech-devsecops](https://www.linkedin.com/in/narendra-ai-fintech-devsecops/)
 - **GitHub:** [github.com/nakulbhati](https://github.com/nakulbhati)
@@ -123,6 +123,6 @@ I welcome conversations about enterprise architecture, cloud and platform strate
 </p>
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nakulbhati&show_icons=true&hide_border=true&rank_icon=github" alt="Nakul's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nakulbhati&show_icons=true&hide_border=true&rank_icon=github" alt="Narendra's GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nakulbhati&layout=compact&hide_border=true" alt="Most used languages" />
 </p>
