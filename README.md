@@ -1,98 +1,118 @@
-## Hello World! <img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/Hi.gif" width="20px"> 💁🏻‍♂️👇 Check out my Git Hub Profile👇</h2>
-<br/>
-<img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/nakulbhati.png"></h2>
-<br/>
+# Nakul Bhati
+### Cloud & Technology Architecture Leader
 
-- I'm a DevOps Engineer who is passionate about making open-source more accessible, creating technology to elevate people, and building community. 
-- I'm a business-oriented technologist with 10 years of experience in the area of Cloud & DevOps, Specializing in cloud infrastructure, virtualization & Networking.
-- Experienced in a wide range of technologies, with unique and in-depth experience in OpenStack, AWS, VMware & Linux, DevOps.
-- My main goal is to improve my professional skills while recreating & redesigning projects in a wide range of technologies.
-- I like challenging position where I can effectively contribute my technical skills and help me grow as an individual and acutely gain business knowledge.
+**Enterprise Architecture · Cloud & Platform Strategy · Cybersecurity · Digital Transformation · AI**
 
+I connect deep engineering experience with architecture and technology leadership to design, modernise and secure enterprise platforms.
 
-For more details see [stackoverflow](https://stackoverflow.com/story/nakulsinghbhati).
+With **12+ years in technology**, I have worked across cloud computing, infrastructure, virtualization, automation and cybersecurity, spanning AWS, Microsoft Azure, Red Hat OpenShift, Kubernetes and private-cloud environments.
 
-# TECH STACK
-  ###  Languages (I have been excelling in)
-  
-      🐍 Python
-      🤖 Bash
-      🦾 Power Shell
-      📦 Node.JS (Beginner)
-      
-<br/>
+I currently lead DevOps and cloud platform initiatives in the financial-exchange environment at **Abu Dhabi Securities Exchange (ADX)**. My work brings together engineering, infrastructure, security and delivery to support reliable, scalable and well-governed technology services.
 
- ## DevOps Tools (I have experience on)
-             
-| Version Control                | Continuous Integration               | Automated Testing                          |
-|--------------------------------|--------------------------------------|--------------------------------------------|
-| :---                           | :---                                 | :---                                       |
-| • Git Lab                      | • Jenkins                            | • Selenium                                 |
-| • Git Hub                      | • Azure DevOps                       | • SoapUI                                   |
-| • Code Commit                  | • AWS Code Build                     | • Pester (Power Shell Module for testing ) |
-|                                | • Git Lab                            | • PostMan (API testing)                    |
-|                                | • Git Hub Action                     |                                            |
-|                                |                                      |                                            | 
-       
-     
-| Continuous Deployment          | DevSecOps                            | Automation                                 |
-|--------------------------------|--------------------------------------|--------------------------------------------|
-| :---                           | :---                                 | :---                                       |
-| • Azure DevOps                 | • Qualys                             | • Terraform (IAAC)                         |
-| • GitLab                       | • CodeQL Analysis                    | • Ansible                                  |
-| • Code Deploy                  | • snyk                               | • Pulumi                                   |
-| • Octopus                      | • Sqreen                             | • MAAS (Ubuntu)                            |
-| • Ansible                      |                                      |                                            |
-| • Spinnaker                    |                                      |                                            |
-      
-      
-| Cloud Computing                | Container Technology &emsp; &emsp;   | Operating System                           |
-|--------------------------------|--------------------------------------|--------------------------------------------|
-| :---                           | :---                                 | :---                                       |
-| • AWS                          | • EKS/ECS                            | • Windows                                  |
-| • Azure                        | • OpenShift                          | • Red Hat                                  |
-| • GCP                          | • Docker                             | • Suse                                     |
-| • OpenStack                    | • Kubernetes                         | • Ubuntu                                   |
-|                                | • AKS/ACS                            | • Kali Linux                               |
-|                                |                                      | • Mac OS                                   |
-                                                                                                                      
-                                                                                                                      
-                                                                                                                      
-                                                          
-| Network Tools                  | Monitoring tools                     | Log management                             | 
-|--------------------------------|--------------------------------------|--------------------------------------------|
-|:---                            |:---                                  |:---                                        |
-| • Wire shark                   | • PRTG                               | • ELK                                      |
-| • Tcpdump                      | • Prometheus                         | • FluentD                                  |
-|                                | • Zabbix                             | • Splunk                                   |
-|                                | • Netwrix Auditor                    |                                            |
-|                                | • Sensu                              |                                            |  
-      
-      
-      
-### Certification 
-      • AWS Certified Solution Architect - Associate
-      • Azure Certified DevOps Engineer Expert – (AZ-400) 
-      • Azure Certified Developer Associate – (AZ-204)
-      • Red Hat Certified System Administrator (RHCSA)
-      • Red Hat Certified Engineer (RHCE)
-      • Red Hat OpenStack(CL210)
-      • Net backup Version 8.0 (VERITAS)
+My focus is broader than tools or pipelines: **architecture aligned with business goals, security by design, operational resilience and measurable transformation.**
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/kunwar-nakul-singh-bhati/) · [Stack Overflow Story](https://stackoverflow.com/story/nakulsinghbhati) · [Email](mailto:nakul.bhati@yahoo.in)
 
-### Support or Contact
+---
 
-👨🏻‍💻Please feel free to get in touch, I'll be happy to help!💁🏻‍♂️ [Email](nakul.bhati@yahoo.in)
+## Architecture & Leadership Focus
 
-####
+| Domain | Focus |
+|---|---|
+| **Enterprise & Solution Architecture** | Architecture decisions, platform modernisation, integration and technology roadmaps |
+| **Cloud & Infrastructure Strategy** | AWS, Azure, hybrid cloud, private cloud, virtualization and OpenStack |
+| **Platform Engineering** | Red Hat OpenShift, Kubernetes, container platforms and platform automation |
+| **Cybersecurity & DevSecOps** | Cloud security, secure CI/CD, vulnerability management, policy and compliance automation |
+| **Reliability & Resilience** | High availability, disaster recovery, observability and operational excellence |
+| **Digital Transformation** | Modernisation, standardisation, automation and technology-enabled business outcomes |
+| **AI & Emerging Technology** | AI infrastructure, agentic AI initiatives, MCP and secure enterprise integration |
+| **Technology Leadership** | Cross-functional delivery, stakeholder alignment, technical direction and vendor collaboration |
 
-<a href="https://github.com/nakulbhati" target="_blank"><img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/fb.png" alt="Facebook" width="30"></a>
-<a href="https://twitter.com/local__tourist" target="_blank"><img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/tw.png" alt="Twitter" width="30"></a>
-<a href="https://www.instagram.com/local__tourist/" target="_blank"><img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/ig.png" alt="Instagram" width="30"></a>
-<a href="https://www.linkedin.com/in/kunwar-nakul-singh-bhati/" target="_blank"><img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/in.png" alt="LinkedIn" width="30"></a>
-<a href="https://github.com/nakulbhati" target="_blank"><img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/git.png" alt="GitHub" width="30"></a>
-<a href="https://github.com/nakulbhati" target="_blank"><img src="https://raw.githubusercontent.com/nakulbhati/nakulbhati/master/contain/www.png" alt="Website" width="30"></a>
+## Selected Transformation Experience
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nakulbhati&color=brightgreen" alt="nakulbhati" /> </p>
-<p align="left"><img width="50%" src="https://github-readme-stats.vercel.app/api?username=nakulbhati&show_icons=true&theme=monokai&count_private=true" <p align="right"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nakulbhati&theme=merko&layout=compact&hide_langs_below=1" /></p>
+### Enterprise platform modernisation
+Contributing to the design and evolution of enterprise platforms across cloud, private-cloud and hybrid environments, with an emphasis on scalability, resilience, security and operational consistency.
+
+### Private cloud & OpenShift transformation
+Worked on a private-cloud platform initiative involving migration from AWS-based workloads to on-premises infrastructure using Red Hat OpenShift and OpenShift Virtualization. The solution was designed around a target of **30 million live users**, with a scale path toward **100 million**. The initiative also focused on high availability, disaster recovery and infrastructure efficiency.
+
+### DevSecOps & security automation
+Integrating security and compliance practices into delivery workflows through infrastructure-as-code scanning, container security, code analysis and automated controls.
+
+### AI & agentic platform initiatives
+Contributed from the DevOps and security perspective to AI coworker and agentic-AI initiatives, focusing on the infrastructure, automation and security foundations needed for enterprise adoption.
+
+---
+
+## Technology Landscape
+
+**Cloud & Infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+
+**Platforms & Orchestration**
+
+![OpenShift](https://img.shields.io/badge/Red_Hat_OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**Automation & Delivery**
+
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Security & Observability**
+
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square)
+![Checkov](https://img.shields.io/badge/Checkov-5A45FF?style=flat-square)
+![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=flat-square&logo=dynatrace&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+
+**Engineering foundations:** Linux · Python · Bash · PowerShell · Networking · CI/CD · Infrastructure as Code
+
+---
+
+## Certifications
+
+- AWS Certified Solutions Architect – Associate
+- Microsoft Certified: DevOps Engineer Expert (AZ-400)
+- Microsoft Certified: Azure Developer Associate (AZ-204)
+- Red Hat Certified Engineer (RHCE)
+- Red Hat Certified System Administrator (RHCSA)
+- Red Hat OpenStack Certification (CL210)
+- Veritas NetBackup Version 8.0
+
+---
+
+## Technology Leadership Principles
+
+- **Business-aligned architecture:** Start with business capabilities and outcomes, then make technology decisions.
+- **Security by design:** Build security, governance and compliance into platforms and delivery processes.
+- **Resilience at scale:** Design for availability, recoverability, performance and operational continuity.
+- **Automation as a foundation:** Standardise repeatable work and enable engineering teams to deliver safely.
+- **Pragmatic innovation:** Adopt cloud-native and AI capabilities where they create measurable value.
+
+---
+
+## Connect
+
+I welcome conversations about enterprise architecture, cloud and platform strategy, cybersecurity, technology transformation and responsible enterprise AI adoption.
+
+- **LinkedIn:** [linkedin.com/in/kunwar-nakul-singh-bhati](https://www.linkedin.com/in/kunwar-nakul-singh-bhati/)
+- **GitHub:** [github.com/nakulbhati](https://github.com/nakulbhati)
+- **Email:** [nakul.bhati@yahoo.in](mailto:nakul.bhati@yahoo.in)
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=nakulbhati&color=0e75b6&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nakulbhati&show_icons=true&hide_border=true&rank_icon=github" alt="Nakul's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nakulbhati&layout=compact&hide_border=true" alt="Most used languages" />
+</p>
